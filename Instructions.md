@@ -1,3 +1,5 @@
+## Resize and Crop
+
 This option allows you to enter the desired width and height, along with the gravity for the crop.  Gravity can be a bit confusing, but is easy once you understand it.  It defaults to "Center", but can take any of the following entries:
 
 * Northwest
