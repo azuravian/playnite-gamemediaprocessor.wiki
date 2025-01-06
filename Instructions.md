@@ -1,3 +1,7 @@
+## Resize
+
+This was the first option in the processor and it's fairly self-explanatory.  You can set the max width and height and the image will be resized, but will keep the same aspect ratio.  It will not crop and it will not distort the image by default.  You can uncheck the "Keep Aspect Ratio" button and then it will allow the images to be stretched or squished to meet the new size.  The "Only Shrink" option (on by default) will only process images if they are going to get smaller in dimensions as a result.
+
 ## Resize and Crop
 
 This option allows you to enter the desired width and height, along with the gravity for the crop.  Gravity can be a bit confusing, but is easy once you understand it.  It defaults to "Center", but can take any of the following entries:
