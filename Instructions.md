@@ -78,3 +78,15 @@ Examples:
 | Transparent | Transparent After | Solid | Solid After |
 | --- | --- | --- | --- |
 | ![pngegg](https://github.com/user-attachments/assets/bc4cf020-314a-4828-836e-0a07b367bd25) | ![pngegg-trim](https://github.com/user-attachments/assets/02231856-c87a-4e78-b58a-e831bae82769) | ![image](https://github.com/user-attachments/assets/1d84daa8-c2e3-4234-b43e-03b9cfae718b) | ![image](https://github.com/user-attachments/assets/0fa69c72-baf4-464f-bcc5-2afc54b0eec3) |
+
+## Flip
+
+This option will flip the image horizontally.  I typically use it for background images where there is more detail on the same side that my theme shows the game's logo.  This will flip the image, like looking at it in a mirror so if the image has text the text will be reversed.
+
+Example:
+
+***
+
+| Before | After |
+| --- | --- |
+| ![image](https://github.com/user-attachments/assets/0a9f61c3-796b-4e09-b857-565e819077ca) | ![image](https://github.com/user-attachments/assets/f7d53589-64ff-4a32-963b-a04056cd5020) |
