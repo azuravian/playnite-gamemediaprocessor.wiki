@@ -16,7 +16,7 @@ Examples:
 
 ***
 
-1. Using south:
+1. Using South:
 
 | Before | Options | After |
 | --- | --- | --- |
