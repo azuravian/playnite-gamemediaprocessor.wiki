@@ -35,3 +35,46 @@ Examples:
 | Before | Options | After |
 | --- | --- | --- |
 | ![image](https://github.com/user-attachments/assets/3135e106-bb91-4898-b6ba-706fcc8835b5) | ![image](https://github.com/user-attachments/assets/58870cd8-517a-4105-a5fc-8bc05865d6da) | ![image](https://github.com/user-attachments/assets/94de9b05-23f2-46dc-809c-dcc567429984) |
+
+## Grayscale
+
+This option is fairly self-explanatory and takes no entry.  It converts the image to grayscale.
+
+## Colorshift
+
+This option shifts the hue of the color around a hue colorwheel, like the one below, using an angle from 0 to 360:
+![image](https://github.com/user-attachments/assets/eab6cf56-b45f-47e1-bb0b-e2ca7bdb4a15)
+
+Where this might get confusing is that the shift is a rotation around the wheel from the original color(s), not from 0.  So a number close to 0 or 360 will result in an image similar to the original, while a number between 40 and 320 will be a more pronounced change.
+
+Examples:
+
+***
+
+| Original | Colorshift 30 | Colorshift 120 |
+| --- | --- | --- |
+| ![image](https://github.com/user-attachments/assets/57dbdf98-e252-4dd4-aa50-6c6d8b688eed) | ![image](https://github.com/user-attachments/assets/fef13dc8-3dff-4af9-bee8-761a7e822bd5) | ![image](https://github.com/user-attachments/assets/b8e67368-58f3-4623-81f9-72a0fdd205cd) |
+
+## Fade
+
+This option fades the edges of images.  I use this for logos/icons that have a sharp edge (where I can't find a good transparent image).
+
+Example:
+
+***
+
+| Original | After (Fade level of 20) |
+| --- | --- |
+| ![image](https://github.com/user-attachments/assets/e1525001-fbcf-4bfb-a3d9-7a9111a3a25f) | ![image](https://github.com/user-attachments/assets/458f5025-7694-48ed-bcd7-2ffac18e3ffc) |
+
+## Trim
+
+This option can automatically remove any border from the image. There is a checkbox (default: checked) that will only remove the border if it is transparent. I use this to remove the transparent padding on a lot of logos that are downloaded.  If you have an image that has a solid color border around it, it will work for that as well, removing the border and leaving the rest of the image.
+
+Examples:
+
+*** 
+
+| Transparent | Transparent After | Solid | Solid After |
+| --- | --- | --- | --- |
+| ![image](https://github.com/user-attachments/assets/f1c8122e-cfcd-44eb-92f4-3996f3a05066) | ![image](https://github.com/user-attachments/assets/22287c1e-edde-4659-9f33-4ea5748a89b4) | ![image](https://github.com/user-attachments/assets/1d84daa8-c2e3-4234-b43e-03b9cfae718b) | ![image](https://github.com/user-attachments/assets/9d439f7e-ca9e-4593-8381-1155f4b25506) |
