@@ -20,8 +20,6 @@ Each of these represents the direction from which the image portion will remain 
 
 Examples:
 
-***
-
 1. Using South:
 
 | Before | Options | After |
@@ -40,9 +38,13 @@ Examples:
 | --- | --- | --- |
 | ![image](https://github.com/user-attachments/assets/3135e106-bb91-4898-b6ba-706fcc8835b5) | ![image](https://github.com/user-attachments/assets/58870cd8-517a-4105-a5fc-8bc05865d6da) | ![image](https://github.com/user-attachments/assets/94de9b05-23f2-46dc-809c-dcc567429984) |
 
+***
+
 ## Grayscale
 
 This option is fairly self-explanatory and takes no entry.  It converts the image to grayscale.
+
+***
 
 ## Colorshift
 
@@ -53,11 +55,11 @@ Where this might get confusing is that the shift is a rotation around the wheel 
 
 Examples:
 
-***
-
 | Original | Colorshift 30 | Colorshift 120 |
 | --- | --- | --- |
 | ![image](https://github.com/user-attachments/assets/57dbdf98-e252-4dd4-aa50-6c6d8b688eed) | ![image](https://github.com/user-attachments/assets/fef13dc8-3dff-4af9-bee8-761a7e822bd5) | ![image](https://github.com/user-attachments/assets/b8e67368-58f3-4623-81f9-72a0fdd205cd) |
+
+***
 
 ## Fade
 
@@ -65,31 +67,29 @@ This option fades the edges of images.  I use this for logos/icons that have a s
 
 Example:
 
-***
-
 | Original | After (Fade level of 20) |
 | --- | --- |
 | ![image](https://github.com/user-attachments/assets/e1525001-fbcf-4bfb-a3d9-7a9111a3a25f) | ![image](https://github.com/user-attachments/assets/458f5025-7694-48ed-bcd7-2ffac18e3ffc) |
+
+***
 
 ## Trim
 
 This option can automatically remove any border from the image. There is a checkbox (default: checked) that will only remove the border if it is transparent. I use this to remove the transparent padding on a lot of logos that are downloaded.  If you have an image that has a solid color border around it, it will work for that as well, removing the border and leaving the rest of the image.
 
-Examples:
-
-*** 
+Examples: 
 
 | Transparent | Transparent After | Solid | Solid After |
 | --- | --- | --- | --- |
 | ![pngegg](https://github.com/user-attachments/assets/bc4cf020-314a-4828-836e-0a07b367bd25) | ![pngegg-trim](https://github.com/user-attachments/assets/02231856-c87a-4e78-b58a-e831bae82769) | ![image](https://github.com/user-attachments/assets/1d84daa8-c2e3-4234-b43e-03b9cfae718b) | ![image](https://github.com/user-attachments/assets/0fa69c72-baf4-464f-bcc5-2afc54b0eec3) |
+
+***
 
 ## Flip
 
 This option will flip the image horizontally.  I typically use it for background images where there is more detail on the same side that my theme shows the game's logo.  This will flip the image, like looking at it in a mirror so if the image has text the text will be reversed.
 
 Example:
-
-***
 
 | Before | After |
 | --- | --- |
