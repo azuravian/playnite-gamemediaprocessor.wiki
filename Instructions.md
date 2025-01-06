@@ -77,4 +77,4 @@ Examples:
 
 | Transparent | Transparent After | Solid | Solid After |
 | --- | --- | --- | --- |
-| ![image](https://github.com/user-attachments/assets/f1c8122e-cfcd-44eb-92f4-3996f3a05066) | ![image](https://github.com/user-attachments/assets/22287c1e-edde-4659-9f33-4ea5748a89b4) | ![image](https://github.com/user-attachments/assets/1d84daa8-c2e3-4234-b43e-03b9cfae718b) | ![image](https://github.com/user-attachments/assets/9d439f7e-ca9e-4593-8381-1155f4b25506) |
+| ![image](https://github.com/user-attachments/assets/f1c8122e-cfcd-44eb-92f4-3996f3a05066) | ![image](https://github.com/user-attachments/assets/22287c1e-edde-4659-9f33-4ea5748a89b4) | ![image](https://github.com/user-attachments/assets/1d84daa8-c2e3-4234-b43e-03b9cfae718b) | ![image](https://github.com/user-attachments/assets/0fa69c72-baf4-464f-bcc5-2afc54b0eec3) |
